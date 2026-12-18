@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: momhub-auto-dispatch-sim
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SIM_ENV
+        value: staging
+      - key: PORT
+        value: "8080"
+      - key: SUPABASE_URL
+        value: https://tfufxtjemwmawpoxibal.supabase.co
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_KEY
+        sync: false
+      - key: SIM_PASSWORD
+        value: Test@123456
